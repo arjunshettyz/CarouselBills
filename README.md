@@ -1,4 +1,4 @@
-# CRED Carousel
+# Card Carousel through API Data Fetching
 
 A Flutter application demonstrating a smooth vertical swipeable carousel with no frame drops, using Clean Architecture and Bloc state management.
 
